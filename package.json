@@ -1,0 +1,16 @@
+{
+  "name": "assignment",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -r \"npm:dev:frontend\" \"npm:dev:server\"",
+    "dev:frontend": "npm run dev -w frontend",
+    "dev:server": "npm run dev -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
